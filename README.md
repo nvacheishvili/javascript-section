@@ -17,3 +17,4 @@ node hello.js
 - `making-decisions-if-the-ternary-truthy-and-falsy`: `decisions.js`, `if` / `else if` / `else`, the ternary (`? :`), truthy and falsy (Making decisions: if, the ternary, truthy and falsy)
 - `loops-for-and-while`: `loops.js`, the `for` loop (start, condition, step, `track++`), the `while` loop, counting up to a limit (Loops: for and while)
 - `functions-scope-and-jsdoc`: `functions.js`, functions with a parameter and `return`, calling them, scope, a JSDoc comment (Functions, scope, and JSDoc)
+- `copying-versus-sharing-primitives-references-sort-and-tosorted`: `copying.js`, a number copied (its own value) versus an array shared (one list, two names), a `const` array that can still change, `sort()` versus `toSorted()`, sorting numbers with a compare function (Copying versus sharing: primitives, references, sort and toSorted)
